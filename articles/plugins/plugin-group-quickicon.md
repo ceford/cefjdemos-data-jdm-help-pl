@@ -9,7 +9,7 @@
 
 ## Opis grupy
 
-Szybkie ikony są wyświetlane w panelach pulpitu głównego, aby zapewnić łatwy wizualny dostęp do funkcji Joomla jako alternatywę dla korzystania z menu administratora. Niektóre szybkie ikony uzyskują dodatkowe informacje po początkowym wyświetleniu. Wtyczki służą do uzyskiwania tych dodatkowych informacji. Na przykład poniżej przedstawiono panel sprawdzania aktualizacji, informujący o dostępności dwóch aktualizacji rozszerzeń.
+Szybkie ikony są wyświetlane w panelach pulpitu głównego, aby zapewnić łatwy wizualny dostęp do funkcji Joomla jako alternatywę dla korzystania z menu administratora. Niektóre szybkie ikony uzyskują dodatkowe informacje po początkowym wyświetleniu. Wtyczki służą do uzyskiwania tych dodatkowych informacji. Na przykład poniżej przedstawiono panel powiadomień, informujący o dostępności trzech aktualizacji rozszerzeń, z których dwie to aktualizacje zabezpieczeń.
 
 ![Panel sprawdzania aktualizacji na pulpicie głównym](../../../pl/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ Jeśli uważnie obserwujesz ładowanie lub ponowne ładowanie strony, zobaczysz,
 ### Szybka ikona — powiadomienie o aktualizacjach rozszerzeń Joomla!
 
 Sprawdza dostępność aktualizacji zainstalowanych rozszerzeń innych firm i powiadamia o nich podczas odwiedzania strony pulpitu głównego.
+
+Od wersji Joomla 5.4.9 i 6.2 powiadomienie podaje również nazwę każdego rozszerzenia, które ma aktualizację zabezpieczeń.
 
 - **Grupa** Grupa tej wtyczki (ta wartość jest porównywana z grupą używaną w modułach szybkich ikon do wstrzykiwania ikon).
 

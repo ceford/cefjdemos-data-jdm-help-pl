@@ -68,6 +68,12 @@ symbol plusa, prowadzi do formularza tworzenia nowego elementu.
   strefę czasową, język, konfigurację serwera, ustawienia sesji
   i metadane.
 
+#### Panel powiadomień
+
+Pokazuje, czy coś wymaga uwagi, na przykład aktualizacje, zmienione nadpisania lub pilne wnioski dotyczące prywatności. Kolor zielony oznacza, że wszystko jest w porządku. Kolor pomarańczowy lub czerwony oznacza, że należy to sprawdzić: wybierz powiadomienie, aby przejść do właściwej strony.
+
+Powiadomienie o rozszerzeniach jest czerwone, gdy dostępne są aktualizacje. Od wersji Joomla 5.4.9 i 6.2 podaje ono również nazwę każdego rozszerzenia, które ma aktualizację zabezpieczeń. Te aktualizacje zainstaluj najpierw.
+
 ## Wskazówki
 
 Dostęp z innych stron: wybierz logo Joomla.

@@ -37,6 +37,17 @@ artykułach pomocy:
 
 ![Lista aktualizacji rozszerzeń](../../../pl/images/extensions/extensions-update/01-update-list.png)
 
+## Aktualizacje zabezpieczeń
+
+Od wersji Joomla 5.4.9 i 6.2 etykieta pod nazwą informuje, że aktualizacja usuwa problem z bezpieczeństwem, oraz jak poważny jest ten problem:
+
+- **Critical** (krytyczny) lub **High** (wysoki): czerwona etykieta. Zainstaluj aktualizację jak najszybciej.
+- **Medium** (średni) lub **Low** (niski): pomarańczowa etykieta.
+
+Etykieta pokazuje najpoważniejszy problem usunięty od czasu zainstalowanej wersji. Może to być problem usunięty w wersji wcześniejszej niż ta, która jest teraz dostępna.
+
+Informację tę podaje twórca rozszerzenia. Aktualizacja bez etykiety również może usuwać problem z bezpieczeństwem.
+
 ## Wskazówki
 
 - Na tym ekranie będą wyświetlane tylko rozszerzenia obsługujące system
